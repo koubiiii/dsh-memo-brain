@@ -1,0 +1,12 @@
+node_modules/
+release/
+dist-zip/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.ac.bin
+*.bak
+local-curated.json
+custom-concepts.json
+.DS_Store
+Thumbs.db

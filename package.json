@@ -1,0 +1,51 @@
+{
+  "name": "dsh-memo-brain",
+  "version": "1.0.0",
+  "description": "Zero-dependency Brain-Inspired Spatial Memory Palace MCP adapter & standalone memory engine for DeepSeek Harness (DSH), powered by Node >= 22.13 native node:sqlite + FTS5 + CSR Aho-Corasick (.ac.bin). Derived from koubiiii/agy-memo-brain.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "dsh-memo-brain": "./scripts/adapt-dsh.mjs",
+    "dsh-memo-cli": "./src/memo-cli.mjs",
+    "dsh-memo-mcp": "./src/mcp-server.mjs"
+  },
+  "files": [
+    "src/",
+    "scripts/",
+    "bench/",
+    "docs/",
+    "install.ps1",
+    "install.bat",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "install-dsh": "node ./scripts/adapt-dsh.mjs install",
+    "install-dsh-shared": "node ./scripts/adapt-dsh.mjs install --shared-agy",
+    "uninstall-dsh": "node ./scripts/adapt-dsh.mjs uninstall",
+    "doctor": "node ./scripts/adapt-dsh.mjs doctor",
+    "test": "node ./bench/test-core.mjs && node ./bench/test-dsh-adapter.mjs",
+    "test:core": "node ./bench/test-core.mjs",
+    "test:dsh": "node ./bench/test-dsh-adapter.mjs",
+    "stress": "node ./bench/stress-test-v3.mjs",
+    "cli": "node ./src/memo-cli.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "memory-palace",
+    "mcp",
+    "sqlite",
+    "fts5",
+    "aho-corasick",
+    "token-optimization",
+    "zero-dependency",
+    "windows"
+  ],
+  "author": "koubiiii (https://github.com/koubiiii)",
+  "license": "MIT"
+}
